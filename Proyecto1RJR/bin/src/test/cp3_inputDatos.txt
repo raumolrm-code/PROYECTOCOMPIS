@@ -1,0 +1,21 @@
+// ==========================================
+// PRUEBA 3: Input de datos y con IF.
+// Traduccion:
+// int sal = 0;
+// print("Ingrese cantidad de sal:");
+// read(sal);
+// int limite = 5;
+// if (sal > limite) { print("Se paso"); } else { print("Bien"); }
+// ==========================================
+
+RESERVA CUCHARADA sal = 0;
+SACA_AL_MOSTRADOR("Ingrese cantidad de sal:");
+PREGUNTA_AL_CLIENTE(sal);
+
+RESERVA CUCHARADA limite = 5;
+
+PRUEBA_SAZON ( sal SE_PASA limite ) {
+    SACA_AL_MOSTRADOR("Se paso de sal");
+} PLAN_B {
+    SACA_AL_MOSTRADOR("Esta bien sazonado");
+}

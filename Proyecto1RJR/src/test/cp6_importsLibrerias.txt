@@ -1,0 +1,16 @@
+// ==========================================
+// PRUEBA 6: Llamar a librerias externas.
+// Traduccion:
+// import "java.util.Scanner";
+// import "java.lang.Math";
+// int numero = 10;
+// print("Librerias cargadas");
+// ==========================================
+
+TRAE_UTENSILIOS "java.util.Scanner" ;
+TRAE_UTENSILIOS "java.lang.Math" ;
+
+RESERVA CUCHARADA numero = 10;
+
+SACA_AL_MOSTRADOR("Librerias externas cargadas correctamente.");
+SACA_AL_MOSTRADOR(numero);

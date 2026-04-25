@@ -1,0 +1,16 @@
+cp7_error_lexico.txt
+
+// ==========================================
+// PRUEBA 7: Prueba negativa con un fallo léxico.
+// En esta prueba se usa un símbolo inválido "$"
+// que no pertenece a ningún token definido en el lexer.
+// Por lo tanto, el analizador léxico debe rechazar la cadena.
+//
+// SOLUCION CORRECTA:
+// RESERVA CUCHARADA temperatura = 25;
+// SACA_AL_MOSTRADOR(temperatura);
+// ==========================================
+
+RESERVA CUCHARADA temperatura = 25$;
+SACA_AL_MOSTRADOR(temperatura);
+cp8_error_sintactico.txt

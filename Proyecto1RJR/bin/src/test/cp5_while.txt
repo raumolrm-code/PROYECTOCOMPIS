@@ -1,0 +1,22 @@
+// ==========================================
+// PRUEBA 5: Variables, entrada/salida y bucle while.
+// Traduccion:
+// int repeticiones = 0;
+// print("Cuantas veces mezclamos?:");
+// read(repeticiones);
+// int tiempo = 0;
+// while (tiempo < repeticiones) { print("Mezclando..."); tiempo = tiempo + 1; }
+// ==========================================
+
+RESERVA CUCHARADA repeticiones = 0;
+SACA_AL_MOSTRADOR("Cuantas veces mezclamos?:");
+PREGUNTA_AL_CLIENTE(repeticiones);
+
+RESERVA CUCHARADA tiempo = 0;
+
+A_FUEGO_LENTO ( tiempo SE_QUEDA repeticiones ) {
+    SACA_AL_MOSTRADOR("Mezclando ingredientes...");
+    MARINAR tiempo = tiempo JUNTAR 1;
+}
+
+SACA_AL_MOSTRADOR("Mezcla terminada");

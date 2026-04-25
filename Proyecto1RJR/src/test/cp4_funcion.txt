@@ -1,0 +1,18 @@
+// ==========================================
+// PRUEBA 4: Funcion con parametros y retorno, llamada desde principal.
+// Traduccion:
+// int sumar(int a, int b) { return a + b; }
+// int resultado = 0;
+// resultado = sumar(5, 3);
+// print("Resultado:"); print(resultado);
+// ==========================================
+
+RECETA_MAESTRA CUCHARADA sumar ( CUCHARADA a, CUCHARADA b ) {
+    SIRVE_YA a JUNTAR b;
+}
+
+RESERVA CUCHARADA resultado = 0;
+MARINAR resultado = PREPARAR sumar(5, 3);
+
+SACA_AL_MOSTRADOR("Resultado de la suma:");
+SACA_AL_MOSTRADOR(resultado);

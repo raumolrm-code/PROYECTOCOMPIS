@@ -1,0 +1,6 @@
+// ==========================================
+// PRUEBA 1: "Hola Mundo"
+// Traduccion: print("Hola Mundo");
+// ==========================================
+
+SACA_AL_MOSTRADOR("Hola Mundo"),

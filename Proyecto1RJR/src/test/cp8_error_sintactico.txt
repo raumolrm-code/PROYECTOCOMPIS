@@ -1,0 +1,15 @@
+// ==========================================
+// PRUEBA 8: Prueba negativa con un fallo de sintaxis.
+// En esta prueba la condición del IF está incompleta,
+// ya que después del operador SE_PASA falta una expresión.
+// Por lo tanto, el parser debe rechazar la cadena.
+//
+// SOLUCION CORRECTA:
+// PRUEBA_SAZON (sal SE_PASA 5) {
+//     SACA_AL_MOSTRADOR("Error de condicion");
+// }
+// ==========================================
+
+PRUEBA_SAZON (sal SE_PASA) {
+    SACA_AL_MOSTRADOR("Error de condicion");
+}

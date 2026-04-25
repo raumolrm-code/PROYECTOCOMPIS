@@ -1,0 +1,17 @@
+// ==========================================
+// PRUEBA 2: Operacion aritmetica basica.
+// Traduccion:
+// int a = 10;
+// int b = 5;
+// a = a + b;
+// print("El resultado es:");
+// print(a);
+// ==========================================
+
+RESERVA CUCHARADA a = 10;
+RESERVA CUCHARADA b = 5;
+
+MARINAR a = a JUNTAR b;
+
+SACA_AL_MOSTRADOR("El resultado es:");
+SACA_AL_MOSTRADOR(a);
